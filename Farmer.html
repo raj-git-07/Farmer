@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriPay - Farmer Government Benefit Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f9f6;
+overflow-x:hidden;
+}
+
+/* Header */
+
+header{
+background:linear-gradient(135deg,#0b6b2c,#1db954);
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin:0 15px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffe600;
+}
+
+/* Hero */
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:65px;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+max-width:900px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 40px;
+background:#ffd500;
+color:black;
+font-weight:700;
+border-radius:50px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* Stats */
+
+.stats{
+padding:80px 8%;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.stat-card{
+background:white;
+padding:35px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat-card h2{
+font-size:40px;
+color:#1db954;
+}
+
+.stat-card p{
+margin-top:10px;
+}
+
+/* Features */
+
+.section-title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+font-weight:800;
+color:#124d22;
+}
+
+.features{
+padding:80px 8%;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.feature{
+background:white;
+padding:30px;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.feature:hover{
+transform:translateY(-10px);
+}
+
+.feature h3{
+margin-bottom:15px;
+color:#0b6b2c;
+}
+
+/* Dashboard */
+
+.dashboard{
+padding:80px 8%;
+background:white;
+}
+
+.dashboard-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.dashboard-card{
+background:linear-gradient(135deg,#0f7c35,#25d366);
+color:white;
+padding:30px;
+border-radius:20px;
+}
+
+.dashboard-card h3{
+font-size:28px;
+margin-bottom:10px;
+}
+
+/* Transfer Section */
+
+.transfer{
+padding:80px 8%;
+}
+
+.transfer-box{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+input,select{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+}
+
+button{
+width:100%;
+padding:15px;
+background:#1db954;
+color:white;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+}
+
+button:hover{
+background:#0b6b2c;
+}
+
+/* Schemes */
+
+.schemes{
+padding:80px 8%;
+background:white;
+}
+
+.scheme-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.scheme{
+padding:25px;
+border-radius:20px;
+background:#f8f8f8;
+}
+
+.scheme h3{
+color:#0b6b2c;
+margin-bottom:10px;
+}
+
+/* Announcement */
+
+.announcement{
+padding:80px 8%;
+background:linear-gradient(135deg,#0b6b2c,#25d366);
+color:white;
+text-align:center;
+}
+
+.announcement h2{
+font-size:42px;
+margin-bottom:20px;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+padding:50px 8%;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+footer h3{
+margin-bottom:15px;
+}
+
+footer p{
+color:#bbb;
+line-height:1.8;
+}
+
+.copy{
+text-align:center;
+margin-top:30px;
+padding-top:20px;
+border-top:1px solid #333;
+color:#888;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🌾 AgriPay</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Schemes</a>
+<a href="#">Transfers</a>
+<a href="#">Dashboard</a>
+<a href="#">Support</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Farmer Government Money Transfer Portal</h1>
+<p>Secure Direct Benefit Transfer (DBT), Subsidies, Crop Insurance, Farmer Loans, Scheme Tracking, Financial Support and Real-Time Payment Monitoring.</p>
+<a href="#" class="btn">Apply Now</a>
+</div>
+</section>
+
+<section class="stats">
+<div class="stat-card">
+<h2>50M+</h2>
+<p>Registered Farmers</p>
+</div>
+
+<div class="stat-card">
+<h2>₹500B+</h2>
+<p>Transferred Benefits</p>
+</div>
+
+<div class="stat-card">
+<h2>100%</h2>
+<p>Secure Payments</p>
+</div>
+
+<div class="stat-card">
+<h2>24/7</h2>
+<p>Farmer Support</p>
+</div>
+</section>
+
+<section class="features">
+
+<h2 class="section-title">Portal Features</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>💰 Direct Benefit Transfer</h3>
+<p>Government funds directly transferred to farmer bank accounts.</p>
+</div>
+
+<div class="feature">
+<h3>🌱 Crop Subsidy Management</h3>
+<p>Track fertilizer, seed and farming subsidies.</p>
+</div>
+
+<div class="feature">
+<h3>📈 Payment Tracking</h3>
+<p>Monitor transfer status in real-time.</p>
+</div>
+
+<div class="feature">
+<h3>🛡 Crop Insurance</h3>
+<p>Apply and claim insurance benefits digitally.</p>
+</div>
+
+<div class="feature">
+<h3>🏦 Loan Assistance</h3>
+<p>Government-backed agricultural loan schemes.</p>
+</div>
+
+<div class="feature">
+<h3>📱 Mobile Notifications</h3>
+<p>SMS and app updates for every transaction.</p>
+</div>
+
+<div class="feature">
+<h3>🌍 Multi-Language Support</h3>
+<p>Accessible for farmers across different regions.</p>
+</div>
+
+<div class="feature">
+<h3>🤝 Farmer Helpline</h3>
+<p>24x7 assistance and grievance redressal.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard">
+
+<h2 class="section-title">Farmer Dashboard</h2>
+
+<div class="dashboard-grid">
+
+<div class="dashboard-card">
+<h3>₹ 25,000</h3>
+<p>Benefits Received</p>
+</div>
+
+<div class="dashboard-card">
+<h3>3 Active</h3>
+<p>Government Schemes</p>
+</div>
+
+<div class="dashboard-card">
+<h3>Approved</h3>
+<p>Loan Status</p>
+</div>
+
+<div class="dashboard-card">
+<h3>Verified</h3>
+<p>KYC Status</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="transfer">
+
+<h2 class="section-title">Money Transfer Request</h2>
+
+<div class="transfer-box">
+
+<input type="text" placeholder="Farmer Name">
+
+<input type="text" placeholder="Farmer ID">
+
+<input type="text" placeholder="Bank Account Number">
+
+<input type="text" placeholder="IFSC Code">
+
+<select>
+<option>Select Scheme</option>
+<option>PM-Kisan</option>
+<option>Crop Subsidy</option>
+<option>Insurance Benefit</option>
+<option>Loan Subsidy</option>
+</select>
+
+<button>Submit Request</button>
+
+</div>
+
+</section>
+
+<section class="schemes">
+
+<h2 class="section-title">Government Schemes</h2>
+
+<div class="scheme-grid">
+
+<div class="scheme">
+<h3>PM-Kisan</h3>
+<p>Income support for eligible farming families.</p>
+</div>
+
+<div class="scheme">
+<h3>Crop Insurance</h3>
+<p>Protection against crop loss due to disasters.</p>
+</div>
+
+<div class="scheme">
+<h3>Soil Health Program</h3>
+<p>Improve productivity through soil testing.</p>
+</div>
+
+<div class="scheme">
+<h3>Farm Equipment Subsidy</h3>
+<p>Financial assistance for modern machinery.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="announcement">
+
+<h2>Latest Government Announcement</h2>
+
+<p>
+New subsidy transfer cycle begins this month.
+Eligible farmers can apply online and track payment status instantly.
+</p>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+<h3>About AgriPay</h3>
+<p>
+Modern digital platform connecting farmers with government financial support.
+</p>
+</div>
+
+<div>
+<h3>Quick Links</h3>
+<p>Apply Scheme</p>
+<p>Track Payment</p>
+<p>Farmer Registration</p>
+<p>Help Center</p>
+</div>
+
+<div>
+<h3>Support</h3>
+<p>Email: support@agripay.gov</p>
+<p>Phone: 1800-000-000</p>
+<p>24/7 Helpline</p>
+</div>
+
+</div>
+
+<div class="copy">
+© 2026 AgriPay Government Farmer Transfer Portal. All Rights Reserved.
+</div>
+
+</footer>
+
+</body>
+</html>
